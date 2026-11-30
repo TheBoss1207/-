@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Walrus",
+    "areaMaxM2": 120,
+    "menu": "розширене меню",
+    "staff": {
+      "cashiers": 2,
+      "bakers": 2,
+      "bakerAssistants": 2,
+      "servers": 2
+    },
+    "hasSeating": true
+  },
+  {
+    "name": "Horseshoe",
+    "areaMaxM2": 120,
+    "menu": "розширене меню",
+    "staff": {
+      "cashiers": 2,
+      "bakers": 2,
+      "bakerAssistants": 2,
+      "servers": 2
+    },
+    "hasSeating": true
+  },
+  {
+    "name": "Handlebar",
+    "areaMaxM2": 120,
+    "menu": "розширене меню",
+    "staff": {
+      "cashiers": 2,
+      "bakers": 2,
+      "bakerAssistants": 2,
+      "servers": 2
+    },
+    "hasSeating": true
+  }
+]

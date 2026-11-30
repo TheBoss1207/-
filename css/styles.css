@@ -18,6 +18,10 @@ address {
     font-style: normal;
 }
 
+address {
+    font-style: normal;
+}
+
 ul {
     list-style-type: none;
 }
@@ -78,30 +82,4 @@ ul {
 
 .traditions-text .uppercase {
     text-transform: uppercase;
-}
-
-.format-title {
-    font-size: 24px;
-    font-weight: 600;
-}
-
-.format-text {
-    font-size: 14px;
-    font-weight: 300;
-}
-
-/* Footer */
-.address-link {
-    color: var(--color-primary-light);
-    font-size: 16px;
-    font-weight: 300;
-    text-decoration: none;
-}
-
-.address-link:hover {
-    color: var(--color-brand-light);
-}
-
-.address-copyright {
-    font-size: 14px;
 }
